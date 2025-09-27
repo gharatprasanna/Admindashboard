@@ -1,0 +1,59 @@
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 10px;
+}
+
+.filled-card {
+  background: linear-gradient(135deg, #0ac282, #3b82f6);
+  color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 100%;
+  max-width: 280px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.filled-card .image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.filled-card h2 {
+  margin: 10px 0 5px 0;
+}
+
+.filled-card .role {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.filled-card .desc {
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+.card-button {
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  background: #fff;
+  color: #0ac282;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.card-button:hover {
+  background: #e0f7f1;
+  transform: scale(1.05);
+}

@@ -1,0 +1,97 @@
+.stats-card {
+  background: #1f2937;
+  border-radius: 12px;
+  padding: 15px;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 280px; /* same as dashboard card */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-sizing: border-box;
+}
+
+.revenue-box.main {
+  background: linear-gradient(135deg, #0ac282, #3b82f6);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.revenue-box.main .label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.revenue-box.main .amount {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.revenue-grid {
+  display: flex;
+  gap: 10px;
+}
+
+.revenue-box {
+  flex: 1 1 50%;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  color: #fff;
+  font-weight: bold;
+}
+
+.revenue-box.online {
+  background: #0ac282;
+}
+
+.revenue-box.offline {
+  background: #3b82f6;
+}
+
+.revenue-box .label {
+  font-size: 0.8rem;
+}
+
+.revenue-box .amount {
+  font-size: 1.2rem;
+  margin: 5px 0;
+}
+
+.revenue-box .percent {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.social-box {
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.social-box.youtube {
+  background: #ff5858;
+}
+
+.social-box.twitter {
+  background: #0ac282;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .revenue-grid {
+    flex-direction: column;
+  }
+}
